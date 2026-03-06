@@ -1,0 +1,149 @@
+{
+  "inventory": [
+    {
+      "SKU_ID": "F001",
+      "Item_Name": "Plastic Chair (Without arm)",
+      "Main_Category": "Furniture",
+      "Service_Tier": "Normal",
+      "Unit_Price": 50,
+      "Stock_Count": 500,
+      "AI_Tags": ["seating", "chair", "basic", "event furniture"]
+    },
+    {
+      "SKU_ID": "F002",
+      "Item_Name": "Cushion Chair",
+      "Main_Category": "Furniture",
+      "Service_Tier": "Luxury",
+      "Unit_Price": 75,
+      "Stock_Count": 300,
+      "AI_Tags": ["seating", "chair", "luxury", "comfortable", "wedding"]
+    },
+    {
+      "SKU_ID": "F010",
+      "Item_Name": "Round Table (6ft)",
+      "Main_Category": "Furniture",
+      "Service_Tier": "Normal",
+      "Unit_Price": 500,
+      "Stock_Count": 100,
+      "AI_Tags": ["table", "dining", "round", "6ft"]
+    },
+    {
+      "SKU_ID": "F011",
+      "Item_Name": "Round Table (5ft)",
+      "Main_Category": "Furniture",
+      "Service_Tier": "Normal",
+      "Unit_Price": 400,
+      "Stock_Count": 80,
+      "AI_Tags": ["table", "dining", "round", "5ft"]
+    },
+    {
+      "SKU_ID": "G001",
+      "Item_Name": "Water Glass",
+      "Main_Category": "Glassware",
+      "Service_Tier": "Normal",
+      "Unit_Price": 15,
+      "Stock_Count": 1000,
+      "AI_Tags": ["glass", "water", "beverage", "basic"]
+    },
+    {
+      "SKU_ID": "G010",
+      "Item_Name": "Wine Glass",
+      "Main_Category": "Glassware",
+      "Service_Tier": "Luxury",
+      "Unit_Price": 25,
+      "Stock_Count": 500,
+      "AI_Tags": ["glass", "wine", "luxury", "celebration"]
+    },
+    {
+      "SKU_ID": "C001",
+      "Item_Name": "Spoon",
+      "Main_Category": "Cutlery",
+      "Service_Tier": "Normal",
+      "Unit_Price": 10,
+      "Stock_Count": 1000,
+      "AI_Tags": ["cutlery", "spoon", "dining", "utensil"]
+    },
+    {
+      "SKU_ID": "C005",
+      "Item_Name": "Fork",
+      "Main_Category": "Cutlery",
+      "Service_Tier": "Normal",
+      "Unit_Price": 10,
+      "Stock_Count": 1000,
+      "AI_Tags": ["cutlery", "fork", "dining", "utensil"]
+    },
+    {
+      "SKU_ID": "C010",
+      "Item_Name": "Knife",
+      "Main_Category": "Cutlery",
+      "Service_Tier": "Normal",
+      "Unit_Price": 10,
+      "Stock_Count": 1000,
+      "AI_Tags": ["cutlery", "knife", "dining", "utensil"]
+    },
+    {
+      "SKU_ID": "CR001",
+      "Item_Name": "Dinner Plate",
+      "Main_Category": "Crockery",
+      "Service_Tier": "Normal",
+      "Unit_Price": 25,
+      "Stock_Count": 800,
+      "AI_Tags": ["plate", "dining", "dinner", "crockery"]
+    },
+    {
+      "SKU_ID": "CR010",
+      "Item_Name": "Bowl",
+      "Main_Category": "Crockery",
+      "Service_Tier": "Normal",
+      "Unit_Price": 20,
+      "Stock_Count": 600,
+      "AI_Tags": ["bowl", "serving", "crockery"]
+    },
+    {
+      "SKU_ID": "M001",
+      "Item_Name": "German Marquee",
+      "Main_Category": "Marquee",
+      "Service_Tier": "Luxury",
+      "Unit_Price": 50,
+      "Stock_Count": 5000,
+      "Price_Type": "per_sqft",
+      "AI_Tags": ["marquee", "tent", "outdoor", "shelter", "luxury"]
+    },
+    {
+      "SKU_ID": "L001",
+      "Item_Name": "Table Cloth (6ft)",
+      "Main_Category": "Linen",
+      "Service_Tier": "Normal",
+      "Unit_Price": 100,
+      "Stock_Count": 200,
+      "AI_Tags": ["linen", "tablecloth", "decoration"]
+    },
+    {
+      "SKU_ID": "L010",
+      "Item_Name": "Chair Cover",
+      "Main_Category": "Linen",
+      "Service_Tier": "Luxury",
+      "Unit_Price": 75,
+      "Stock_Count": 400,
+      "AI_Tags": ["linen", "chair cover", "decoration", "luxury"]
+    },
+    {
+      "SKU_ID": "S001",
+      "Item_Name": "Stage Platform (4x8 ft)",
+      "Main_Category": "Stage",
+      "Service_Tier": "Normal",
+      "Unit_Price": 1500,
+      "Stock_Count": 50,
+      "AI_Tags": ["stage", "platform", "performance", "presentation"]
+    },
+    {
+      "SKU_ID": "S010",
+      "Item_Name": "Stage Backdrop",
+      "Main_Category": "Stage",
+      "Service_Tier": "Luxury",
+      "Unit_Price": 2500,
+      "Stock_Count": 20,
+      "AI_Tags": ["stage", "backdrop", "decoration", "luxury", "wedding"]
+    }
+  ]
+}
